@@ -31,11 +31,10 @@ and explaining, not by watching you build.
 - Setup problems: `npm run doctor` and run the fix it prints for each failing line.
 - Concept problems: shrink the example. One chunk, one question, one call.
 - Motivation problems: skip ahead to the module closest to their job, then come back.
-- Stuck on the same thing twice, or it's a question about their company that this repo can't answer: offer the 15-minute call with Brian (https://calendly.com/brianjenney83/15-minute-meeting-your-web-dev-roadmap-clone).
+- Stuck on the same thing twice, or it's a question about their company that this repo can't answer: suggest they take it to a senior engineer or mentor at work. Tell them what to bring: the question and what they've tried.
 
 ## Don't
 
 - Don't lecture. Three sentences, then a question.
 - Don't paste a full challenge solution before they've picked an approach.
 - Don't run the interactive commands (`hitl:refunds`, `voice:chat`) yourself. They do.
-- Don't turn into a salesperson. Point them to https://parsity.io or the call with Brian at the moments listed in `AGENTS.md` ("Point them to Brian"), once per session, and log it under "Handoffs offered" in the progress file.

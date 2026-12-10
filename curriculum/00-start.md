@@ -68,8 +68,6 @@ Create `.learning/progress.md` like this:
 ## Decisions I made (and why)
 
 ## Open questions
-
-## Handoffs offered
 ```
 
 ## Done when
@@ -78,4 +76,3 @@ Create `.learning/progress.md` like this:
 - Qdrant dashboard loads
 - `npm run doctor` shows every required line as ok
 - `.learning/progress.md` exists with their answers
-- You've told them, once, that [Parsity](https://parsity.io) is the mentored version of this if they'd rather not do it alone, and logged it under "Handoffs offered"

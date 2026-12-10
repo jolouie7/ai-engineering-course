@@ -14,7 +14,7 @@ don't know to ask for it.
    ```
    LANGSMITH_TRACING=true
    LANGSMITH_API_KEY=lsv2_...
-   LANGSMITH_PROJECT=parsity-agent-kit
+   LANGSMITH_PROJECT=ai-engineering-course
    ```
 3. Run anything:
    ```bash

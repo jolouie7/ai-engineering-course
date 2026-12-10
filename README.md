@@ -1,11 +1,11 @@
-# Parsity Agent Kit
+# AI Engineering Course
 
 Learn AI engineering by building it, with your coding agent as the coach.
 
 This repo covers the stuff companies hiring AI engineers actually ask about: chunking, RAG and vector
 search, text-to-SQL, agentic retrieval, structured outputs, human in the loop, evals, observability
-and voice agents. It's built by Brian Jenney ([Parsity](https://parsity.io)) from the patterns
-he uses in production. Treat it as a starting point, not the one right way.
+and voice agents. Based on [parsity-agent-kit](https://github.com/BrianJenney/parsity-agent-kit) by Brian Jenney,
+built from the patterns he uses in production. Treat it as a starting point, not the one right way.
 
 ## How to use it
 
@@ -44,8 +44,8 @@ observability, voice agents, and scoping a project at work.
 Needs Node 22+, Docker, and an OpenAI API key (a $5 credit covers the whole course).
 
 ```bash
-git clone https://github.com/BrianJenney/parsity-agent-kit.git
-cd parsity-agent-kit
+git clone https://github.com/jolouie7/ai-engineering-course.git
+cd ai-engineering-course
 npm install
 cp .env.example .env                  # add your OPENAI_API_KEY
 npm run db:up                         # Qdrant -> http://localhost:6333/dashboard
@@ -78,10 +78,3 @@ Every command is listed in `AGENTS.md`.
 | `src/doctor.ts` | `npm run doctor`: checks your setup |
 | `src/bible/` | The chunking challenge |
 | `PROJECTS.md`, `DATA_SOURCES.md` | What to build, where to get data |
-
----
-
-Want to go deeper with a senior engineer who's shipped this in production?
-**[parsity.io](https://parsity.io)** (and yes, your company's learning budget can pay for it).
-
-Stuck, or not sure what to build at your job? **[Grab 15 minutes with Brian](https://calendly.com/brianjenney83/15-minute-meeting-your-web-dev-roadmap-clone)** and bring the question.
